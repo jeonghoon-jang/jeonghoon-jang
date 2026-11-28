@@ -28,7 +28,7 @@ RAG chatbot and admin console for the Korea Deposit Insurance Corporation (예�
 `FastAPI` `PostgreSQL · pgvector` `BGE-m3-ko` `HyperCLOVA X` `SSE`
 
 ### 🔭 [Model Scout](https://github.com/Model-Scout/Model_Scout) · AI Model & Dataset Recommender
-<sub>2026.09– · Team of 4 · AI Platform Build Challenge · Finalist · [Demo](https://www.youtube.com/watch?v=wYUFb9cDD3Y)</sub>
+<sub>2026.09– · Team of 4 · AI Platform Build Challenge · Main round, 7th · [Demo](https://www.youtube.com/watch?v=wYUFb9cDD3Y)</sub>
 
 Describe a service idea, and it recommends Korean-capable AI models and public datasets to build it.
 - Breaks an idea into the AI roles it needs (embedding, generation, classification, ...)
@@ -47,7 +47,7 @@ Annotated implementations of language model building blocks, from RNN/LSTM to At
 ## ◆ Awards & Competitions
 
 - **2026.09** · LikeLion AI NLP Engineer Bootcamp (5th) — **Excellence Award, 2nd place** · 예솜24
-- **2026.11** · AI Platform Build Challenge (2026 AI 플랫폼 구축 경진대회) — **7th place** · Model Scout
+- **2026.11** · AI Platform Build Challenge (2026 AI 플랫폼 구축 경진대회) — **Advanced to main round, 7th place** · Model Scout
 
 <br>
 
