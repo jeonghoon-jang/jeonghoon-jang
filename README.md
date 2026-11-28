@@ -17,13 +17,32 @@ RAG와 LLM 서비스를 만들고 평가해 왔고,
 
 ## ◆ Projects
 
-| Project | What it does | Highlights |
-|---|---|---|
-| **[예솜24](https://github.com/likelion-8/kdic-rag-chatbot)**<br><sub>KDIC · 2026.07–09 · Team of 5</sub> | RAG chatbot and admin console for the Korea Deposit Insurance Corporation, answering from official guidance with sources and application links | Recall@5 **95.6%**<br>Source accuracy **31.7% → 78.5%**<br>**₩2.24** per question |
-| **[Model Scout](https://github.com/Model-Scout/Model_Scout)**<br><sub>2026.09– · Team of 4 · [Demo](https://www.youtube.com/watch?v=wYUFb9cDD3Y)</sub> | Turns a service idea into recommended Korean-capable AI models and public datasets, with evidence from original sources | Model search Hit@3 **90.6%**<br>Public data Hit@3 **97.7%**<br>Recall@5 **0.265 → 0.390** |
-| **[llm-programming](https://github.com/jeonghoon-jang/llm-programming)**<br><sub>2026.09– · Coursework</sub> | Annotated PyTorch implementations from RNN/LSTM to Attention, Transformer, and Qwen2.5 | Built from scratch, step by step |
+### 🏦 [예솜24](https://github.com/likelion-8/kdic-rag-chatbot) · KDIC RAG Chatbot
+<sub>2026.07–09 · Team of 5 · LikeLion AI NLP Bootcamp · 🥈 Excellence Award</sub>
 
-<br>
+RAG chatbot and admin console for the Korea Deposit Insurance Corporation (예금보험공사).
+- Answers from official guidance documents, with sources, required documents, and application links
+- Multi-turn conversation, clarifying questions for ambiguous queries, answer grounding checks
+- Admin console for document change detection, re-indexing, and evaluating settings before release
+
+`FastAPI` `PostgreSQL · pgvector` `BGE-m3-ko` `HyperCLOVA X` `SSE`
+
+### 🔭 [Model Scout](https://github.com/Model-Scout/Model_Scout) · AI Model & Dataset Recommender
+<sub>2026.09– · Team of 4 · AI Platform Build Challenge · Finalist · [Demo](https://www.youtube.com/watch?v=wYUFb9cDD3Y)</sub>
+
+Describe a service idea, and it recommends Korean-capable AI models and public datasets to build it.
+- Breaks an idea into the AI roles it needs (embedding, generation, classification, ...)
+- Checks Korean support, GPU memory, and license for each candidate, with quotes from model cards
+- Shows where each model fits in an implementation flow, plus a spec and coding-agent prompt
+
+`LangGraph` `FastAPI` `Supabase · pgvector` `Hybrid search` `Next.js`
+
+### 📚 [llm-programming](https://github.com/jeonghoon-jang/llm-programming) · LLM Building Blocks in PyTorch
+<sub>2026.09– · Coursework, Sangmyung Univ.</sub>
+
+Annotated implementations of language model building blocks, from RNN/LSTM to Attention, Transformer, and a pretrained LLM (Qwen2.5), with experiments.
+
+`PyTorch` `Transformer` `Qwen2.5`
 
 ## ◆ Awards & Competitions
 
