@@ -37,13 +37,16 @@ Describe a service idea, and it recommends Korean-capable AI models and public d
 
 `LangGraph` `FastAPI` `Supabase · pgvector` `Hybrid search` `Next.js`
 
-### 📚 [llm-programming](https://github.com/jeonghoon-jang/llm-programming) · LLM Building Blocks in PyTorch
-<sub>2026.09– · Coursework, Sangmyung Univ.</sub>
+<br>
 
-Annotated implementations of language model building blocks, from RNN/LSTM to Attention, Transformer, and a pretrained LLM (Qwen2.5), with experiments.
+## ◆ Study Log
 
-`PyTorch` `Transformer` `Qwen2.5`
+### 📚 [llm-programming](https://github.com/jeonghoon-jang/llm-programming) · LLM Programming Coursework
+<sub>2026.09– · Sangmyung Univ.</sub>
 
+Annotated study log of language model building blocks, from RNN/LSTM to Attention, Transformer, a pretrained LLM (Qwen2.5), and LoRA fine-tuning, with experiments.
+
+`PyTorch` `Transformer` `Qwen2.5` `LoRA`
 ## ◆ Awards & Competitions
 
 - **2026.09** · LikeLion AI NLP Engineer Bootcamp (5th) — **Excellence Award, 2nd place** · 예솜24
