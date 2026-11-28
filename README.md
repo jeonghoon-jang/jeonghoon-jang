@@ -28,7 +28,7 @@ RAG와 LLM 서비스를 만들고 평가해 왔고,
 ## ◆ Awards & Competitions
 
 - **2026.09** · LikeLion AI NLP Engineer Bootcamp (5th) — **Excellence Award, 2nd place** · 예솜24
-- **2026.11** · AI Platform Build Challenge (2026 AI 플랫폼 구축 경진대회) — **Finalist, 7th place** · Model Scout
+- **2026.11** · AI Platform Build Challenge (2026 AI 플랫폼 구축 경진대회) — **7th place** · Model Scout
 
 <br>
 
