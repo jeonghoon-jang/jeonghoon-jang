@@ -51,6 +51,7 @@ Annotated study log of language-model building blocks in PyTorch, from N-grams a
 `PyTorch` `Attention` `Transformer` `Qwen2.5` `LoRA`
 
 <br>
+
 ## ◆ Awards & Competitions
 
 - **2026.09** · LikeLion AI NLP Engineer Bootcamp (5th) — **Excellence Award, 2nd place** · 예솜24
