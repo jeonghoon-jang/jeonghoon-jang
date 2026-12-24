@@ -44,7 +44,7 @@ Describe a service idea, and it recommends Korean-capable AI models and public d
 ### 📚 [llm-programming](https://github.com/jeonghoon-jang/llm-programming) · LLM Programming Coursework
 <sub>2026.09–12 · Sangmyung Univ.</sub>
 
-Annotated study log of language model building blocks, from RNN/LSTM to Attention, Transformer, a pretrained LLM (Qwen2.5), and LoRA fine-tuning, with experiments.
+Coursework study log from RNN/LSTM and attention to Transformer language models and Qwen2.5 LoRA fine-tuning. Includes a compact BeRP LM and a weight-tying comparison.
 
 `PyTorch` `Transformer` `Qwen2.5` `LoRA`
 ## ◆ Awards & Competitions
