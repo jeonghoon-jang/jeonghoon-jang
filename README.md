@@ -42,7 +42,7 @@ Describe a service idea, and it recommends Korean-capable AI models and public d
 ## ◆ Study Log
 
 ### 📚 [llm-programming](https://github.com/jeonghoon-jang/llm-programming) · LLM Programming Coursework
-<sub>2026.09– · Sangmyung Univ.</sub>
+<sub>2026.09–12 · Sangmyung Univ.</sub>
 
 Annotated study log of language model building blocks, from RNN/LSTM to Attention, Transformer, a pretrained LLM (Qwen2.5), and LoRA fine-tuning, with experiments.
 
